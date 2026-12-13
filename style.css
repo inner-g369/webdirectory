@@ -1,0 +1,132 @@
+/* ---------- Base ---------- */
+:root {
+  --bg: #e3cba5;
+  --header: #426159;
+  --outline: #000;
+  --circle-size: min(100%, 340px);
+  --label-size: clamp(0.8rem, 1.6vw + 0.2rem, 1.45rem);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  font-family: "Montserrat", Arial, sans-serif;
+  min-height: 100vh;
+  padding: 0 0 48px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--header);
+  border: 3px solid var(--outline);
+  margin: 12px 12px 0;
+  padding: 10px 14px;
+}
+
+.logo { display: block; width: clamp(56px, 9vw, 110px); height: auto; }
+
+.site-title {
+  flex: 1;
+  text-align: center;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 0.02em;
+  font-size: clamp(1.5rem, 4.6vw, 3.4rem);
+  line-height: 1;
+}
+
+.about-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: none;
+  width: clamp(64px, 10vw, 120px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #9da49d;
+  border: 2px solid var(--outline);
+  color: #fff;
+  text-decoration: none;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1rem, 2.6vw, 2rem);
+  line-height: 1.1;
+}
+
+/* ---------- Circle grid ---------- */
+.directory {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 3vw, 48px) 12px;
+  max-width: 1150px;
+  margin: clamp(20px, 4vw, 48px) auto 0;
+  padding: 0 clamp(8px, 2vw, 24px);
+  justify-items: center;
+}
+
+.circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--circle-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 4px solid var(--outline);
+  padding: 6%;
+  text-align: center;
+  text-decoration: none;
+  background: var(--circle-bg);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.circle:hover,
+.circle:focus-visible {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+
+/* Same font size for every label */
+.label {
+  font-size: var(--label-size);
+  font-weight: 700;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.label span {
+  background: var(--label-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ---------- Individual colors ---------- */
+.c1  { --circle-bg: #56b94c; --label-bg: #3cb4f0; --text: #fff; }
+.c2  { --circle-bg: #a7ec82; --label-bg: #1e325f; --text: #fff; }
+.c3  { --circle-bg: #4c8c2b; --label-bg: #82b4eb; --text: #fff; }
+.c4  { --circle-bg: #1bd13e; --label-bg: #6ea0d7; --text: #fff; }
+.c5  { --circle-bg: #65b872; --label-bg: #286eb4; --text: #fff; }
+.c6  { --circle-bg: #2d8c54; --label-bg: #6270b1; --text: #fff; }
+.c7  { --circle-bg: #3c54f6; --label-bg: #96a05a; --text: #000; }
+.c8  { --circle-bg: #5485ca; --label-bg: #d5e68a; --text: #000; }
+.c9  { --circle-bg: #559ec9; --label-bg: #a3cd39; --text: #000; }
+.c10 { --circle-bg: #00b5ff; --label-bg: #aaeb78; --text: #000; }
+.c11 { --circle-bg: #7da7cd; --label-bg: #68b873; --text: #000; }
+.c12 { --circle-bg: #1aaeca; --label-bg: #5ab54c; --text: #000; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 520px) {
+  .site-header { margin: 8px 8px 0; padding: 8px 10px; gap: 8px; }
+  .circle { border-width: 3px; padding: 6%; }
+  .label { font-size: clamp(0.5rem, 2.5vw, 0.75rem); line-height: 1.5; }
+  .label span { padding: 1px 3px; }
+}
+

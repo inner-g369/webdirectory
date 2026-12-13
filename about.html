@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | The Master Website Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo-link" aria-label="The Master Website Directory home">
+      <img src="images/logo.png" alt="Master Website Directory logo" class="logo">
+    </a>
+    <p class="brand">The Master Website Directory</p>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-btn">Home</a>
+
+      <div class="dropdown">
+        <button type="button" class="nav-btn dropdown-toggle" aria-haspopup="true" aria-expanded="false">Categories &#9662;</button>
+        <ul class="dropdown-menu">
+            <li><a href="law-government.html">Law &amp; Government</a></li>
+            <li><a href="learning-education.html">Learning &amp; Education</a></li>
+            <li><a href="academic-research.html">Academic Research</a></li>
+            <li><a href="web-development.html">Web Dev &amp; AI Tools</a></li>
+            <li><a href="business.html">Business</a></li>
+            <li><a href="data-science.html">Data &amp; Science</a></li>
+            <li><a href="history-geography.html">History &amp; Geography</a></li>
+            <li><a href="health.html">Health &amp; Medical</a></li>
+            <li><a href="creative-design.html">Creative Design</a></li>
+            <li><a href="productivity.html">Productivity &amp; Utilities</a></li>
+            <li><a href="writing-books.html">Writing &amp; Books</a></li>
+            <li><a href="people-search.html">People Search</a></li>
+        </ul>
+      </div>
+
+      <a href="about.html" class="nav-btn">About Us</a>
+    </nav>
+  </header>
+
+  <section class="page-title">
+    <h1>About Us</h1>
+    <p>What The Master Website Directory is and how to use it.</p>
+    
+  </section>
+
+  <main class="about-body">
+    <p>The Master Website Directory is a curated collection of 120+ websites sorted into 12 categories, from academic research and data to creative design and productivity tools.</p>
+    <p>Choose a category on the home page or from the Categories menu. Each page lists the site address with a short description of what it is used for.</p>
+    <p>Descriptions are short orientation notes, not endorsements. Please confirm that a site is active and appropriate before relying on it.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Master Website Directory &middot; <a href="index.html">Back to all categories</a></p>
+    <p class="fine">Descriptions are short orientation notes, not endorsements. Confirm each site is active before relying on it.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var dd = document.querySelector('.dropdown');
+      var btn = dd.querySelector('.dropdown-toggle');
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = dd.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open);
+      });
+      document.addEventListener('click', function () {
+        dd.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    })();
+  </script>
+
+</body>
+</html>
+
