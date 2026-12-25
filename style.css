@@ -1,7 +1,7 @@
 /* ---------- Base ---------- */
 :root {
   --bg: #8f8d8ae1;
-  --header: #b58f26;
+  --header: #e3d7b7;
   --outline: #000;
   --circle-size: min(100%, 340px);
   --label-size: clamp(0.8rem, 1.6vw + 0.2rem, 1.45rem);
