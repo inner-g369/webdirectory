@@ -1,7 +1,7 @@
 /* ---------- Base ---------- */
 :root {
-  --bg: #e3cba5;
-  --header: #426159;
+  --bg: #8f8d8ae1;
+  --header: #bff3e6;
   --outline: #000;
   --circle-size: min(100%, 340px);
   --label-size: clamp(0.8rem, 1.6vw + 0.2rem, 1.45rem);
@@ -35,7 +35,7 @@ body {
   text-align: center;
   font-family: "Bebas Neue", Impact, sans-serif;
   font-weight: 400;
-  color: #fff;
+  color: #b7e2c9;
   letter-spacing: 0.02em;
   font-size: clamp(1.5rem, 4.6vw, 3.4rem);
   line-height: 1;
@@ -52,7 +52,7 @@ body {
   border-radius: 50%;
   background: #9da49d;
   border: 2px solid var(--outline);
-  color: #fff;
+  color: #55e7c2;
   text-decoration: none;
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(1rem, 2.6vw, 2rem);
@@ -109,18 +109,19 @@ body {
 }
 
 /* ---------- Individual colors ---------- */
-.c1  { --circle-bg: #56b94c; --label-bg: #3cb4f0; --text: #fff; }
-.c2  { --circle-bg: #a7ec82; --label-bg: #1e325f; --text: #fff; }
-.c3  { --circle-bg: #4c8c2b; --label-bg: #82b4eb; --text: #fff; }
-.c4  { --circle-bg: #1bd13e; --label-bg: #6ea0d7; --text: #fff; }
-.c5  { --circle-bg: #65b872; --label-bg: #286eb4; --text: #fff; }
-.c6  { --circle-bg: #2d8c54; --label-bg: #6270b1; --text: #fff; }
-.c7  { --circle-bg: #3c54f6; --label-bg: #96a05a; --text: #000; }
-.c8  { --circle-bg: #5485ca; --label-bg: #d5e68a; --text: #000; }
-.c9  { --circle-bg: #559ec9; --label-bg: #a3cd39; --text: #000; }
-.c10 { --circle-bg: #00b5ff; --label-bg: #aaeb78; --text: #000; }
-.c11 { --circle-bg: #7da7cd; --label-bg: #68b873; --text: #000; }
-.c12 { --circle-bg: #1aaeca; --label-bg: #5ab54c; --text: #000; }
+.c1  { --circle-bg: #e83030; --label-bg: #ffffff; --text: #000; }
+.c2  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; }
+.c3  { --circle-bg: #dd1e10; --label-bg: #ffffff; --text: #000; }
+.c4  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+.c5  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
+.c6  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+.c7  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
+.c8  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+.c9  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
+.c10 { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+.c11 { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
+.c12 { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+
 
 /* ---------- Small screens ---------- */
 @media (max-width: 520px) {
