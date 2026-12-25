@@ -1,7 +1,7 @@
 /* ---------- Base ---------- */
 :root {
   --bg: #8f8d8ae1;
-  --header: #bff3e6;
+  --header: #b58f26;
   --outline: #000;
   --circle-size: min(100%, 340px);
   --label-size: clamp(0.8rem, 1.6vw + 0.2rem, 1.45rem);
@@ -35,7 +35,7 @@ body {
   text-align: center;
   font-family: "Bebas Neue", Impact, sans-serif;
   font-weight: 400;
-  color: #b7e2c9;
+  color: #b48817;
   letter-spacing: 0.02em;
   font-size: clamp(1.5rem, 4.6vw, 3.4rem);
   line-height: 1;
@@ -52,7 +52,7 @@ body {
   border-radius: 50%;
   background: #9da49d;
   border: 2px solid var(--outline);
-  color: #55e7c2;
+  color: #e60b0b;
   text-decoration: none;
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(1rem, 2.6vw, 2rem);
