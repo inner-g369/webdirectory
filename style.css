@@ -109,18 +109,18 @@ body {
 }
 
 /* ---------- Individual colors ---------- */
-.c1  { --circle-bg: #e83030; --label-bg: #ffffff; --text: #000; }
-.c2  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; }
-.c3  { --circle-bg: #dd1e10; --label-bg: #ffffff; --text: #000; }
-.c4  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
-.c5  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
-.c6  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
-.c7  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
-.c8  { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
-.c9  { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
-.c10 { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
-.c11 { --circle-bg: #c42a2a; --label-bg: #ffffff; --text: #000; } 
-.c12 { --circle-bg: #c42a2a; --label-bg: #000000; --text: #fff; } 
+.c1  { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; }
+.c2  { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; }
+.c3  { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; }
+.c4  { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; } 
+.c5  { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; } 
+.c6  { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; } 
+.c7  { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; } 
+.c8  { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; } 
+.c9  { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; } 
+.c10 { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; } 
+.c11 { --circle-bg: #c43d20; --label-bg: #ffffff; --text: #000; } 
+.c12 { --circle-bg: #c43d20; --label-bg: #000000; --text: #fff; } 
 
 
 /* ---------- Small screens ---------- */
